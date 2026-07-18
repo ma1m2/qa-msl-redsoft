@@ -10,6 +10,7 @@ import org.junit.jupiter.api.Test;
 @Feature("Social network")
 @Tag("ui")
 @Owner("SvetaQa")
+@DisplayName("Тесты на ссылки для социальных сетей")
 public class SocialLinksTests extends TestBase{
   HomePage home = new HomePage();
 

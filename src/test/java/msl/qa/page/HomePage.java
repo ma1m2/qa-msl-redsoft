@@ -4,10 +4,12 @@ import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
 import msl.qa.page.component.FooterComponent;
 import msl.qa.page.component.MainMenu;
+import org.junit.jupiter.api.DisplayName;
 
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.$;
 import static com.codeborne.selenide.Selenide.open;
+
 
 public class HomePage extends BasePage{
   private final SelenideElement logo = $(".logo");
@@ -25,28 +27,27 @@ public class HomePage extends BasePage{
     return mainMenu;
   }
 
-  @Step("Open home page")
+  @Step("Открыть главную страницу сайта")
   public HomePage openHomePage() {
     open("/");
     return this;
   }
 
-  @Step("Check Logo on home page")
+  @Step("Проверить отображение логотипа")
   public HomePage checkLogo() {
     logo.shouldBe(visible);
     return this;
   }
 
-  @Step("Check Main Menu on home page")
+  @Step("Проверить отображение главного меню")
   public void checkMainMenu() {
     mainMenu.checkMainMenuVisible();
   }
 
-  @Step("Get browser tab title of home page")
+  @Step("Вернуться на главную страницу сайта")
   public HomePage goToHomePage() {
     logo.shouldBe(visible).click();
     return this;
   }
-
 
 }

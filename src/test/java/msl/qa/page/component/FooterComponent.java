@@ -1,6 +1,5 @@
 package msl.qa.page.component;
 
-import com.codeborne.selenide.ElementsCollection;
 import com.codeborne.selenide.SelenideElement;
 import com.codeborne.selenide.WebDriverRunner;
 import io.qameta.allure.Step;
@@ -11,12 +10,11 @@ import java.util.Map;
 import static com.codeborne.selenide.Condition.attribute;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.$;
-import static com.codeborne.selenide.Selenide.$$;
 import static com.codeborne.selenide.Selenide.sleep;
 
 public class FooterComponent {
 
-  private final SelenideElement telegram = $("social-networks a[href*='t.me']");
+  private final SelenideElement telegram = $("#social-networks a[href*='t.me']");
   private final SelenideElement vk = $("#social-networks a[href*='vk.com']");
   private final SelenideElement social_networks = $("#social-networks");
 

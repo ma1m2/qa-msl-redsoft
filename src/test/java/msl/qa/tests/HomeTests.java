@@ -12,6 +12,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 @Feature("Home Page")
 @Tag("ui")
 @Owner("SvetaQa")
+@DisplayName("Тесты для HomePage")
 public class HomeTests extends TestBase {
 
   @Test
@@ -37,8 +38,7 @@ public class HomeTests extends TestBase {
     String pageTitle = home.openHomePage()
             .mainMenu()
             .openProductInMainMenu()
-            .pageTitle()
-            .getText();
+            .pageTitle();
     assertThat(pageTitle).isEqualTo(PRODUCTS);
   }
 
@@ -48,20 +48,29 @@ public class HomeTests extends TestBase {
     String pageTitle = home.openHomePage()
             .mainMenu()
             .openNewsInMainMenu()
-            .pageTitle()
-            .getText();
+            .pageTitle();
     assertThat(pageTitle).isEqualTo(NEWS);
   }
 
   @Test
-  @DisplayName("Open About Company page and verify page title")
+  @DisplayName("Открыть страницу О Компании и проверить заголовок страницы")
   public void openAboutCompanyPageTest() {
     String pageTitle = home.openHomePage()
             .mainMenu()
             .openAboutCompanyInMainMenu()
-            .pageTitle()
-            .getText();
+            .pageTitle();
     assertThat(pageTitle).isEqualTo(ABOUT_COMPANY);
   }
 
+  @Test
+  @DisplayName("Открыть Учебные Центры и проверить заголовок окна")
+  public void openEduCentersPageTest() {
+    String title = home
+            .openHomePage()
+            .mainMenu()
+            .openEduCentersInEducationMenu()
+            .windowTitle();
+
+    assertThat(title).isEqualTo(TITLE_EDU_CENTERS);
+  }
 }

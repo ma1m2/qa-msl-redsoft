@@ -184,5 +184,5 @@ ____
 ## <img alt="Selenoid" height="25" src="media/logo/Selenoid.svg" width="25"/></a> Примеры видео выполнения тестов на Selenoid
 ____
 <p align="center">
-<img title="Selenoid Video" src="media/video/dfd5a1fda910cc9fbcb9cbb28f9f3661.gif" width="550" height="350"  alt="video">   
+<img title="Selenoid Video" src="media/video/SearchLine13.gif" width="550" height="350"  alt="video">   
 </p>

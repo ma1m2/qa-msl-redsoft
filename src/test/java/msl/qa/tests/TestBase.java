@@ -26,7 +26,7 @@ public class TestBase {
   static void setUp(){
     Configuration.baseUrl = WEB_CONFIG.uiBaseUrl();
     Configuration.browser = WEB_CONFIG.browser();
-    //Configuration.browserSize = WEB_CONFIG.browserSize();
+    Configuration.browserSize = WEB_CONFIG.browserSize();
     Configuration.browserVersion = WEB_CONFIG.browserVersion();
     Configuration.timeout = 6000;
 

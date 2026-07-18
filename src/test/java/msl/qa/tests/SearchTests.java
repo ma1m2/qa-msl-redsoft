@@ -7,29 +7,15 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
-import static msl.qa.tests.TestData.BROSER_ERROR_TEXT;
-import static msl.qa.tests.TestData.SEARCH_ERROR_TEXT;
-import static msl.qa.tests.TestData.TITLE_EDU_CENTERS;
+import static msl.qa.tests.TestData.*;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @Feature("EducationPage Search")
-@Story("Валидация длины")
+@Story("Валидация длины строки")
 @Tag("ui")
 @Owner("SvetaQa")
 @DisplayName("Тесты поисковой строки на EducationPage")
 public class SearchTests extends TestBase{
-
-  @Test
-  @DisplayName("Открыть Учебные Центры и проверить заголовок окна")
-  public void openEduCentersPageTest() {
-    String title = home
-            .openHomePage()
-            .mainMenu()
-            .openEduCentersInEducationMenu()
-            .windowTitle();
-
-    assertThat(title).isEqualTo(TITLE_EDU_CENTERS);
-  }
 
   @Test
   @DisplayName("Проверка поиска с минимальной длиной (2 символа)")
@@ -68,6 +54,7 @@ public class SearchTests extends TestBase{
 
   @Test
   @DisplayName("Ввод 501 символа - сайт должен обрезать")
+  @Tag("negative")
   void searchWithFiveHundredOneSymbols() {
     String query = "a".repeat(501);
 
@@ -79,7 +66,7 @@ public class SearchTests extends TestBase{
   }
 
   @Test
-  @DisplayName("Пустая строка поиска, press Enter, - браузер должен показать ошибку")
+  @DisplayName("В пустой строке поиска нажать Enter - браузер должен показать ошибку")
   @Tag("negative")
   void searchWithEmptyString() {
     String error = home.openHomePage()

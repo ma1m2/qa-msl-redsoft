@@ -13,15 +13,15 @@ public class MainMenu {
   private final SelenideElement mainMenu = $("#main-list");
   private final SelenideElement products = $(byText("Продукты"));
   private final SelenideElement news = $(byText("Новости"));
+  private final SelenideElement aboutCompuny = $(byText("О Компании"));
   private final SelenideElement education = $("li.dropdown a[href='/ru/education']");
   private final SelenideElement educationCenter =
           $("ul.dropdown-list a[href='https://education.red-soft.ru/learn/']");
-
   private final SelenideElement pageTitle = $("h1.page-title");
 
   @Step("Получить заголовок страницы")
-  public SelenideElement pageTitle() {
-    return pageTitle;
+  public String pageTitle() {
+    return pageTitle.getText();
   }
 
   @Step("Поверить отображение главного меню")
@@ -43,7 +43,7 @@ public class MainMenu {
 
   @Step("Открыть пункт О Компании главного меню")
   public MainMenu openAboutCompanyInMainMenu() {
-    mainMenu.shouldBe(visible);
+    aboutCompuny.click();
     return this;
   }
 
