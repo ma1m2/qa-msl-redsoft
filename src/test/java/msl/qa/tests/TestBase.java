@@ -5,6 +5,7 @@ import com.codeborne.selenide.logevents.SelenideLogger;
 import io.qameta.allure.selenide.AllureSelenide;
 import msl.qa.allure.Attach;
 import msl.qa.config.WebConfig;
+import msl.qa.page.HomePage;
 import org.aeonbits.owner.ConfigFactory;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeAll;
@@ -18,13 +19,14 @@ import static com.codeborne.selenide.Selenide.webdriver;
 
 public class TestBase {
 
+  protected HomePage home = new HomePage();
   private static final WebConfig WEB_CONFIG = ConfigFactory.create(WebConfig.class, System.getProperties());
 
   @BeforeAll
   static void setUp(){
     Configuration.baseUrl = WEB_CONFIG.uiBaseUrl();
     Configuration.browser = WEB_CONFIG.browser();
-    Configuration.browserSize = WEB_CONFIG.browserSize();
+    //Configuration.browserSize = WEB_CONFIG.browserSize();
     Configuration.browserVersion = WEB_CONFIG.browserVersion();
     Configuration.timeout = 6000;
 

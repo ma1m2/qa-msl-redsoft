@@ -39,7 +39,7 @@ ____
 <a href="https://gradle.org/"><img src="media/logo/Gradle.svg" width="50" height="50"  alt="Gradle"/></a>  
 <a href="https://selenide.org/"><img src="media/logo/Selenide.svg" width="50" height="50"  alt="Selenide"/></a>  
 <a href="https://aerokube.com/selenoid/"><img src="media/logo/Selenoid.svg" width="50" height="50"  alt="Selenoid"/></a>  
-<a href="ht[images](images)tps://github.com/allure-framework/allure2"><img src="media/logo/Allure_Report.svg" width="50" height="50"  alt="Allure"/></a> 
+<a href="ht[images](images)tps://github.com/allure-framework/allure2"><img src="media/logo/allure.svg" width="50" height="50"  alt="Allure"/></a> 
 <a href="https://qameta.io/"><img src="media/logo/AllureTestOps.svg" width="50" height="50"  alt="Allure TestOps"/></a>   
 <a href="https://www.jenkins.io/"><img src="media/logo/Jenkins.svg" width="50" height="50"  alt="Jenkins"/></a>  
 <a href="https://www.atlassian.com/ru/software/jira/"><img src="media/logo/Jira.svg" width="50" height="50"  alt="Jira"/></a>  
@@ -55,7 +55,7 @@ ____
 - Интеграция с [Allure TestOps](https://qameta.io/)
 - Интеграция с [Jira Software](https://www.atlassian.com/software/jira) 
 
-<img src="media/logo/Allure_Report.svg" style="vertical-align:middle" width="25" height="25"  alt="Allure"/></a>
+<img src="media/logo/allure.svg" style="vertical-align:middle" width="25" height="25"  alt="Allure"/></a>
 Содержание Allure-отчета для каждого кейса:
 * Шаги теста и результат их выполнения
 * Скриншот страницы на последнем шаге (возможность визуально проанализировать, почему упал тест)

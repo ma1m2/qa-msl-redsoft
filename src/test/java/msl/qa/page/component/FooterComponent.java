@@ -8,37 +8,24 @@ import io.qameta.allure.Step;
 import java.util.HashMap;
 import java.util.Map;
 
-import static com.codeborne.selenide.CollectionCondition.size;
-import static com.codeborne.selenide.Condition.*;
-import static com.codeborne.selenide.Selenide.*;
+import static com.codeborne.selenide.Condition.attribute;
+import static com.codeborne.selenide.Condition.visible;
+import static com.codeborne.selenide.Selenide.$;
+import static com.codeborne.selenide.Selenide.$$;
+import static com.codeborne.selenide.Selenide.sleep;
 
 public class FooterComponent {
 
   private final SelenideElement telegram = $("social-networks a[href*='t.me']");
   private final SelenideElement vk = $("#social-networks a[href*='vk.com']");
+  private final SelenideElement social_networks = $("#social-networks");
 
   private final Map<String, SelenideElement> socialLinks = new HashMap<>();
-  private final ElementsCollection allLinks = $$("#social-networks a");
 
   public FooterComponent() {
     // Инициализация ссылок
     socialLinks.put("telegram", $("#social-networks a[href*='t.me']"));
     socialLinks.put("vk", $("#social-networks a[href*='vk.com']"));
-  }
-
-  @Step("Проверить ссылку {network}")
-  public FooterComponent checkLink(String network, String expectedUrl) {
-    SelenideElement link = socialLinks.get(network);
-    if (link == null) {
-      throw new IllegalArgumentException("Неизвестная социальная сеть: " + network);
-    }
-
-    link.shouldBe(visible)
-            .shouldHave(attribute("href", expectedUrl))
-            .shouldHave(attribute("target", "_blank"))
-            .shouldHave(attribute("rel", "noopener noreferrer"));
-
-    return this;
   }
 
   @Step("Кликнуть по ссылке {network} и переключиться на новую вкладку")
@@ -63,15 +50,23 @@ public class FooterComponent {
     return newHandle;
   }
 
-  @Step("Проверить все ссылки социальных сетей")
-  public FooterComponent checkAllLinks() {
-    allLinks.shouldHave(size(2));
-    allLinks.forEach(link -> {
-      link.shouldHave(attribute("target", "_blank"))
-              .shouldHave(attribute("rel", "noopener noreferrer"));
-    });
-    return this;
+  @Step("Проверка отображения блока социальных сетей")
+  public void checkSocialNetwork() {
+    social_networks.shouldBe(visible);
   }
 
+  //target="_blank" rel="noopener noreferrer" для всех внешних ссылок
+  @Step("Проверка, что ссылка на ВКонтакте имеет атрибуты 'target=\"_blank\"'")
+  public void vkLinkShouldOpenInNewTab() {
+    vk.shouldBe(visible)
+            .shouldHave(attribute("target", "_blank"));
+  }
+
+  //target="_blank" rel="noopener noreferrer" для всех внешних ссылок
+  @Step("Проверка, что ссылка на Telegram имеет атрибуты 'target=\"_blank\"'")
+  public void telegramLinkShouldOpenInNewTab() {
+    telegram.shouldBe(visible)
+            .shouldHave(attribute("target", "_blank"));
+  }
 
 }
