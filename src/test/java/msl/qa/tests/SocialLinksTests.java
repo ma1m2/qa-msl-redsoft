@@ -3,6 +3,7 @@ package msl.qa.tests;
 import io.qameta.allure.Feature;
 import io.qameta.allure.Owner;
 import msl.qa.page.HomePage;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;

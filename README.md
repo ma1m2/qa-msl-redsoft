@@ -67,12 +67,10 @@ ____
 ## <a name="Примеры автоматизированных тест-кейсов">**Примеры автоматизированных тест-кейсов:**</a>
 ____
 - ✓ *Проверка открытия главной страницы*
-- ✓ *Отображение лого и гравного меню*
-- ✓ *Проверка ссылок в главном меню*
-- ✓ *Переход на страницу подкатегории*
-- ✓ *Переход на страницу Вакансии*
-- ✓ *Поиск на странице Ред ОС*
-- ✓ *Открытие статьи на странице результата поиска статей*
+- ✓ *Отображение лого и главного меню*
+- ✓ *Проверка открытия страниц при переходе по ссылкам в главном меню*
+- ✓ *Переход на страницу Учебные Центры*
+- ✓ *Поиск на странице Учебные Центры*
 - ✓ *Проверка ссылок на социальные сети в футоре*
 ____
 <a id="jenkins"></a>
@@ -120,13 +118,13 @@ ___
 ### *Основная страница отчёта*
 
 <p align="center">  
-<img title="Allure Overview Dashboard" src="media/screen/allure-dashboard.png" width="850">  
+<img title="Allure Overview Dashboard" src="media/screen/Allure Overview.png" width="850">  
 </p>  
 
 ### *Тест-кейсы*
 
 <p align="center">  
-<img title="Allure Tests" src="media/screen/allure-test-cases.png" width="850">  
+<img title="Allure Tests" src="media/screen/Allure Tests.png" width="850">  
 </p>
 
 ### *Графики*
@@ -156,7 +154,7 @@ ____
 ### *Авто тест-кейсы*
 
 <p align="center">  
-<img title="Allure TestOps Tests" src="media/screen/test-ops-automated-test-cases.png" width="850">  
+<img title="Allure TestOps Tests" src="media/screen/Allure Tests.png" width="850">  
 </p>
 
 ___
@@ -181,7 +179,7 @@ ____
 
 ____
 <a id="video"></a>
-## <img alt="Selenoid" height="25" src="media/logo/Selenoid.svg" width="25"/></a> Примеры видео выполнения тестов на Selenoid
+## <img alt="Selenoid" height="25" src="media/logo/Selenoid.svg" width="25"/></a> Пример видео с запуском теста на Selenoid
 ____
 <p align="center">
 <img title="Selenoid Video" src="media/video/SearchLine13.gif" width="550" height="350"  alt="video">   

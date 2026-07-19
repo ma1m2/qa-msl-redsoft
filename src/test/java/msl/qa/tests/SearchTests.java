@@ -30,7 +30,7 @@ public class SearchTests extends TestBase{
 
   @Test
   @DisplayName("Ввод 13 символов - сайт должен выполнить поиск")
-  void searchWithTwentySymbols() {
+  void searchWithThirteenSymbols() {
     String query = "автоматизации";
 
     home.openHomePage()

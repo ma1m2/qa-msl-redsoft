@@ -2,6 +2,8 @@ package msl.qa.tests;
 
 import io.qameta.allure.Feature;
 import io.qameta.allure.Owner;
+import io.qameta.allure.Severity;
+import io.qameta.allure.SeverityLevel;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
@@ -16,6 +18,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class HomeTests extends TestBase {
 
   @Test
+  @Severity(SeverityLevel.CRITICAL)
   @DisplayName("Открыть домашнюю страницу и проверить Лого и Главное меню")
   public void openHomePageTest(){
     home.openHomePage()
@@ -25,6 +28,7 @@ public class HomeTests extends TestBase {
 
   @Test
   @DisplayName("Открыть домашнюю страницу и проверить заголовок окна")
+  @Severity(SeverityLevel.MINOR)
   public void checkWindowTitleHomePageTest() {
     String title = home
             .openHomePage()
@@ -34,6 +38,7 @@ public class HomeTests extends TestBase {
 
   @Test
   @DisplayName("Открыть страницу Продукты и проверить заголовок страницы")
+  @Severity(SeverityLevel.CRITICAL)
   public void openProductsTest() {
     String pageTitle = home.openHomePage()
             .mainMenu()
@@ -54,6 +59,7 @@ public class HomeTests extends TestBase {
 
   @Test
   @DisplayName("Открыть страницу О Компании и проверить заголовок страницы")
+  @Severity(SeverityLevel.CRITICAL)
   public void openAboutCompanyPageTest() {
     String pageTitle = home.openHomePage()
             .mainMenu()
@@ -64,6 +70,7 @@ public class HomeTests extends TestBase {
 
   @Test
   @DisplayName("Открыть Учебные Центры и проверить заголовок окна")
+  @Severity(SeverityLevel.CRITICAL)
   public void openEduCentersPageTest() {
     String title = home
             .openHomePage()
