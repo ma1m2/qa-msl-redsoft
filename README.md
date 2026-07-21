@@ -166,7 +166,7 @@ ____
 
 ____  
 <p align="center">  
-<img title="Telegram" src="media/screen/tg-bot result.png" width="550">  
+<img title="Telegram" src="media/screen/WhiteRed tg-bot.png" width="550">  
 </p>
 
 ____
