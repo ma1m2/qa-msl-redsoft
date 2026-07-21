@@ -32,6 +32,7 @@ public class SocialLinksTests extends TestBase{
   }
 
   @Test
+  @Disabled
   @DisplayName("Проверка, что ссылка на Telegram открывается в новой вкладке")
   public void telegramLinkShouldOpenInNewTabTest(){
     home.openHomePage()

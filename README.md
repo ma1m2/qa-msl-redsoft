@@ -130,9 +130,7 @@ ___
 ### *Графики*
 
   <p align="center">  
-<img title="Allure Graphics" src="media/screen/allure-report-graphs.png" width="850">
-
-<img title="Allure Graphics" src="media/screen/allure-report-graphs2.png" width="850">  
+<img title="Allure Graphics" src="media/screen/Graphs.png" width="850">
 </p>
 
 ___
@@ -154,7 +152,7 @@ ____
 ### *Авто тест-кейсы*
 
 <p align="center">  
-<img title="Allure TestOps Tests" src="media/screen/Allure Tests.png" width="850">  
+<img title="Allure TestOps Tests" src="media/screen/XXXXX.png" width="850">  
 </p>
 
 ___
