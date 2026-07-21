@@ -74,13 +74,12 @@ ____
 - ✓ *Проверка ссылок на социальные сети в футоре*
 ____
 <a id="jenkins"></a>
-## <img alt="Jenkins" height="25" src="media/logo/Jenkins.svg" width="25"/></a><a name="Сборка"></a>Сборка в [Jenkins](https://jenkins.autotests.cloud/job/C23-MariaStel-demo-simtechdev.ru/)</a>
-## <img width="25" style="vertical-align:middle" title="Jenkins" src="media/logo/Jenkins.svg"> </a> Сборка в <a target="_blank" href="https://jenkins.autotests.cloud/job/sport-marafon-tests/"> Jenkins </a>
+## <img width="25" style="vertical-align:middle" title="Jenkins" src="media/logo/Jenkins.svg"> </a> Сборка в <a target="_blank" href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/"> Jenkins </a>
 Для доступа в Jenkins необходима регистрация на ресурсе [Jenkins](https://jenkins.autotests.cloud/)
 Для запуска сборки необходимо перейти в раздел <code>Build with parameters</code>, выбрать необходимые параметры и нажать кнопку <code>Build</code>.
 ____
 <p align="center">  
-<a href="https://jenkins.autotests.cloud/job/C23-MariaStel-demo-simtechdev.ru/"><img src="images/screen/jenkins.png" alt="Jenkins" width="950"/></a>  
+<a href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/"><img src="images/screen/jenkins.png" alt="Jenkins" width="950"/></a>  
 </p>
 
 
@@ -101,18 +100,13 @@ ___
 ./gradlew clean test -Denv=local
 ```
 
-***Удалённый запуск через Jenkins:***
+***Удалённый запуск в Selenoid:***
 ```bash  
-clean ${TASK}
--Dbrowser=${browser}
--DbrowserVersion=${browserVersion}
--DbrowserSize=${browserSize}
--DUrl=${baseUrl}
--Dselenoid=${selenoid}
+./gradlew clean test -Denv=remote
 ```
 ___
 <a id="allure"></a>
-## <img alt="Allure" height="20" src="media/logo/allure.svg" width="20"/></a> <a name="Allure"></a>Allure [отчет](https://jenkins.autotests.cloud/job/C23-MariaStel-jenkins-unit17/8/allure/)</a>
+## <img alt="Allure" height="20" src="media/logo/allure.svg" width="20"/></a> <a name="Allure"></a>Allure [отчет](https://jenkins.qa.guru/job/C40-ma1m2-redsoft/11/allure/)</a>
 ___
 
 ### *Основная страница отчёта*
@@ -172,7 +166,7 @@ ____
 
 ____  
 <p align="center">  
-<img title="Telegram" src="media/screen/telegram-ui.png" width="550">  
+<img title="Telegram" src="media/screen/Tg-bot notification.png" width="550">  
 </p>
 
 ____

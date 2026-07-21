@@ -6,7 +6,7 @@ import org.aeonbits.owner.Config;
         "classpath:config/${env}.properties",
         "classpath:config/local.properties",
         "system:properties"
-})//./gradlew clean test -Denv=remote
+})//  ./gradlew clean test -Denv=remote
 public interface WebConfig extends Config {
   @Key("env")
   String env();
