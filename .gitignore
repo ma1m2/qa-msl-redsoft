@@ -4,6 +4,10 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+notifications/config.json
+notifications/draft.txt
+notifications/configJenkins.json
+
 ### IntelliJ IDEA ###
 .idea/
 *.iws
