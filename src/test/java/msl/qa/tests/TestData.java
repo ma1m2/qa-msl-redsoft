@@ -9,5 +9,5 @@ public class TestData {
   public static final String SEARCH_MESSAGE = "По вашему запросу ничего не найдено.";
   public static final String SEARCH_ERROR_TEXT = "Пустой поисковый запрос (запрос не содержит букв или цифр).";
   public static final String BROSER_ERROR_TEXT = "Пожалуйста, заполните это поле";
-  public static final String SEARCH_ERROR_LENGTH = "Поисковый запрос превышает максимальную длину.";
+  public static final String KNOWLEDGE_BASE_TITLE = "База знаний";
 }

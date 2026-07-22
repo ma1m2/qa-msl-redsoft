@@ -5,7 +5,7 @@ import io.qameta.allure.Step;
 
 public class BasePage {
 
-  @Step("Get browser tab title of home page")
+  @Step("Получить заголовок окна")
   public String windowTitle() {
     return Selenide.title();
   }

@@ -7,6 +7,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
+import static io.qameta.allure.Allure.step;
 import static msl.qa.tests.TestData.*;
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -74,7 +75,8 @@ public class SearchTests extends TestBase{
             .openEduCentersInEducationMenu()
                     .checkEmptyFieldValidation();
 
-    assertThat(error).isEqualTo(BROSER_ERROR_TEXT);
+    step("Проверка, что ошибка = " + BROSER_ERROR_TEXT,
+            () -> assertThat(error).isEqualTo(BROSER_ERROR_TEXT));
   }
 
   @Test
@@ -87,7 +89,9 @@ public class SearchTests extends TestBase{
             .openEduCentersInEducationMenu()
             .performSearch(query)
             .errorMessageSearchResults();
-    assertThat(error).isEqualTo(SEARCH_ERROR_TEXT);
+
+    step("Проверка, что ошибка = " + SEARCH_ERROR_TEXT,
+            () -> assertThat(error).isEqualTo(SEARCH_ERROR_TEXT));
   }
 
 

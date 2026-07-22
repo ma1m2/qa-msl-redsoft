@@ -8,6 +8,7 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
+import static io.qameta.allure.Allure.step;
 import static msl.qa.tests.TestData.*;
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -33,7 +34,8 @@ public class HomeTests extends TestBase {
     String title = home
             .openHomePage()
             .windowTitle();
-    assertThat(title).isEqualTo(TITLE);
+    step("Проверка, что заголовок окна = " + TITLE,
+            () -> assertThat(title).isEqualTo(TITLE));
   }
 
   @Test
@@ -44,7 +46,8 @@ public class HomeTests extends TestBase {
             .mainMenu()
             .openProductInMainMenu()
             .pageTitle();
-    assertThat(pageTitle).isEqualTo(PRODUCTS);
+    step("Проверка, что заголовок страницы = " + PRODUCTS,
+            () -> assertThat(pageTitle).isEqualTo(PRODUCTS));
   }
 
   @Test
@@ -55,6 +58,8 @@ public class HomeTests extends TestBase {
             .openNewsInMainMenu()
             .pageTitle();
     assertThat(pageTitle).isEqualTo(NEWS);
+    step("Проверка, что заголовок страницы = " + NEWS,
+            () -> assertThat(pageTitle).isEqualTo(NEWS));
   }
 
   @Test
@@ -65,7 +70,9 @@ public class HomeTests extends TestBase {
             .mainMenu()
             .openAboutCompanyInMainMenu()
             .pageTitle();
-    assertThat(pageTitle).isEqualTo(ABOUT_COMPANY);
+
+    step("Проверка, что заголовок страницы = " + ABOUT_COMPANY,
+            () -> assertThat(pageTitle).isEqualTo(ABOUT_COMPANY));
   }
 
   @Test
@@ -78,6 +85,22 @@ public class HomeTests extends TestBase {
             .openEduCentersInEducationMenu()
             .windowTitle();
 
-    assertThat(title).isEqualTo(TITLE_EDU_CENTERS);
+    step("Проверка, что заголовок окна = " + TITLE_EDU_CENTERS,
+            () -> assertThat(title).isEqualTo(TITLE_EDU_CENTERS));
   }
+
+  @Test
+  @DisplayName("Открыть страницу Заказчики, вернуться на главную через клик по логотипу и проверить заголовок окна")
+  @Severity(SeverityLevel.NORMAL)
+  public void openCustomersPageAndSwitchToHomePageTest() {
+    String windowTitle =home.openHomePage()
+            .mainMenu()
+            .openCustomersInMainMenu()
+            .goToHomePage()
+            .windowTitle();
+
+    step("Проверка, что заголовок окна = " + TITLE,
+            () -> assertThat(windowTitle).isEqualTo(TITLE));
+  }
+
 }
