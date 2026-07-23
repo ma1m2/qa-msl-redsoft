@@ -1,5 +1,4 @@
-# Проект по автоматизации тестирования UI для сайта компании [ООО Ред Софт](https://www.red-soft.ru/ru/)
-
+# Проект по автоматизации тестирования UI для сайта компании <a href="https://www.red-soft.ru/ru/" target="_blank" rel="noopener noreferrer">ООО Ред Софт</a>
 <p align="center">
 <img src="media/screen/RedSoft.png"  >
 </p>
@@ -79,7 +78,7 @@ ____
 Для запуска сборки необходимо перейти в раздел <code>Build with parameters</code>, выбрать необходимые параметры и нажать кнопку <code>Build</code>.
 ____
 <p align="center">  
-<a href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/"><img src="images/screen/jenkins.png" alt="Jenkins" width="950"/></a>  
+<a href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/" target="_blank" rel="noopener noreferrer"><img src="media/screen/Jenkins.png" alt="Jenkins" width="950"/></a>  
 </p>
 
 
