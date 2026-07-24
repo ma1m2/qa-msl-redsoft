@@ -2,7 +2,7 @@ package msl.qa.config;
 
 import org.aeonbits.owner.Config;
 
-// ./gradlew clean test -Denv=local -Dbrowser=edge --tests "msl.qa.tests.EdgeTests"
+// ./gradlew clean test -Denv=local -Dbrowser=edge -DincludeTags="smoke"
 //  ./gradlew clean test -Denv=remote -Dbrowser=edge --tests "msl.qa.tests.EdgeTests"
 // ./gradlew clean test -Denv=local --tests "msl.qa.tests.HomeTests"
 @Config.LoadPolicy(Config.LoadType.MERGE)

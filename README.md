@@ -1,4 +1,4 @@
-# Проект по автоматизации тестирования UI для сайта компании [ООО Ред Софт](https://www.red-soft.ru/ru/)
+# Демо-проект автоматизации UI-тестирования для [ООО "Ред Софт"](https://www.red-soft.ru/ru/)
 
 <p align="center">
 <img src="media/screen/RedSoft.png"  >
@@ -9,10 +9,11 @@
 
 ## **Содержание:**
 ____
-
 * <a href="#tools">Технологии и инструменты</a>
 
 * <a href="#cases">Примеры автоматизированных тест-кейсов</a>
+
+* <a href="#структура-проекта">Структура проекта</a>
 
 * <a href="#jenkins">Сборка в Jenkins</a>
 
@@ -73,6 +74,36 @@ ____
 - ✓ *Поиск на странице Учебные Центры*
 - ✓ *Проверка ссылок на социальные сети в футоре*
 ____
+<a id="структура-проекта"></a>
+## 📁 Структура проекта
+
+```text
+src/test/java/msl/qa/
+├── allure/
+│   ├── Attach.java     # вложения для Allure Report (скриншот, видео, логи)
+├── config/
+│   ├── WebConfig.java  # настройки (ключи, url)
+├── page/
+│   ├── BasePage.java       # базовая страница
+│   ├── EducationPage.java  # page object для сля страницы Образование
+│   ├── HomePage.java       # page object для главной страницы
+│   └── component/
+│       ├── FooterComponent.java # компоненты для page object'ов в UI
+│       └── MainMenu.java        # компоненты для page object'ов в UI
+└── tests/
+    ├── HomeTests.java        # тесты для главной страницы
+    ├── SearchTests.java      # тесты для поисковой строки на EducationPage
+    ├── SocialLinksTests.java # тесты на ссылки для социальных сетей
+    ├── SwitchTests.java      # тесты на открытие страницы в новой вкладке браузера
+    ├── TestBase.java         # с методами @BeforeAll, @BeforeEach, @AfterEach
+    └── TestData.java         # статические тестовые данные для проверки строк на сайте
+        
+src/test/resources/
+└── config/
+    ├── local.properties   # файл конфигурации для локального запуска
+    └── remote.properties  # файл конфигурации для удаленного запуска
+```
+____
 <a id="jenkins"></a>
 ## <img width="25" style="vertical-align:middle" title="Jenkins" src="media/logo/Jenkins.svg"> </a> Сборка в <a target="_blank" href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/"> Jenkins </a>
 Для доступа в Jenkins необходима регистрация на ресурсе [Jenkins](https://jenkins.autotests.cloud/)
@@ -86,11 +117,10 @@ ____
 ### **Параметры сборки в Jenkins:**
 
 - *browser (браузер, по умолчанию chrome)*
-- *browserVersion (версия браузера, по умолчанию 100.0)*
-- *browserSize (размер окна браузера, по умолчанию 1920x720)*
-- *task (выбор группы тестов для запуска, по умолчанию все: test)*
-- *Url (адрес тестируемого веб-сайта)*
-- *Env (логин, пароль и адрес удаленного сервера Selenoid)*
+- *browserVersion (версия браузера, по умолчанию пустая строка = последняя версия)*
+- *browserSize (размер окна браузера, по умолчанию 1366x768)*
+- *uiBaseUrl (адрес тестируемого веб-сайта)*
+- *env (файл с конфигурацией, по умолчанию local)*
 
 <a id="console"></a>
 ## Команды для запуска из терминала
