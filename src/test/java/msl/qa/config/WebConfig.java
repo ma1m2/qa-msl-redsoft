@@ -2,11 +2,15 @@ package msl.qa.config;
 
 import org.aeonbits.owner.Config;
 
+// ./gradlew clean test -Denv=local -Dbrowser=edge --tests "msl.qa.tests.EdgeTests"
+//  ./gradlew clean test -Denv=remote -Dbrowser=edge --tests "msl.qa.tests.EdgeTests"
+// ./gradlew clean test -Denv=local --tests "msl.qa.tests.HomeTests"
+@Config.LoadPolicy(Config.LoadType.MERGE)
 @Config.Sources({
+        "system:properties",
         "classpath:config/${env}.properties",
-        "classpath:config/local.properties",
-        "system:properties"
-})//  ./gradlew clean test -Denv=remote
+        "classpath:config/local.properties"
+})
 public interface WebConfig extends Config {
   @Key("env")
   String env();
@@ -27,7 +31,7 @@ public interface WebConfig extends Config {
   String browserVersion();
 
   @Key("browserSize")
-  @DefaultValue("1920x1080")
+  @DefaultValue("1366x768")
   String browserSize();
 
   //===========selenoid:options=============

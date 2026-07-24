@@ -1,4 +1,5 @@
-# Проект по автоматизации тестирования UI для сайта компании <a href="https://www.red-soft.ru/ru/" target="_blank" rel="noopener noreferrer">ООО Ред Софт</a>
+# Проект по автоматизации тестирования UI для сайта компании [ООО Ред Софт](https://www.red-soft.ru/ru/)
+
 <p align="center">
 <img src="media/screen/RedSoft.png"  >
 </p>
