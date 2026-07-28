@@ -81,6 +81,7 @@ ____
 src/test/java/msl/qa/
 ├── allure/
 │   ├── Attach.java     # вложения для Allure Report (скриншот, видео, логи)
+│   └── Manual.java     # аннотация для Мануальных тестов
 ├── config/
 │   ├── WebConfig.java  # настройки (ключи, url)
 ├── page/
@@ -159,24 +160,18 @@ ___
 
 ___
 <a id="allure-testops"></a>
-## <img alt="Allure" height="25" src="media/logo/AllureTestOps.svg" width="25"/></a>Интеграция с <a target="_blank" href="https://allure.autotests.cloud/project/4065/dashboards">Allure TestOps</a>
+## <img alt="Allure" height="25" src="media/logo/AllureTestOps.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://allure.autotests.cloud/project/4065/dashboards">Allure TestOps</a>
 ____
 ### *Allure TestOps Dashboard*
 
 <p align="center">  
-<img title="Allure TestOps Dashboard" src="media/screen/testops-overview.png" width="850">  
+<img title="Allure TestOps Dashboard" src="media/screen/test-ops-dashboard.png" width="850">  
 </p>  
 
-### *Ручные тест-кейсы*
+### *Авто и Ручные тест-кейсы*
 
 <p align="center">  
-<img title="Allure Tests" src="media/screen/manual-test-cases.png" width="850">  
-</p>
-
-### *Авто тест-кейсы*
-
-<p align="center">  
-<img title="Allure TestOps Tests" src="media/screen/XXXXX.png" width="850">  
+<img title="Allure Tests" src="media/screen/test-cases.png" width="850">  
 </p>
 
 ___
@@ -184,7 +179,7 @@ ___
 ## <img alt="Jira" height="25" src="media/logo/Jira.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://jira.autotests.cloud/browse/HOMEWORK-1116">Jira</a>
 ____
 <p align="center">  
-<img title="Jira" src="media/screen/jira.png" width="850">  
+<img title="Jira" src="media/screen/jira-run-task.png" width="850">  
 </p>
 
 ____
@@ -196,7 +191,7 @@ ____
 
 ____  
 <p align="center">  
-<img title="Telegram" src="media/screen/WhiteRed tg-bot.png" width="550">  
+<img title="Telegram" src="media/screen/tg-bot.png" width="550">  
 </p>
 
 ____
