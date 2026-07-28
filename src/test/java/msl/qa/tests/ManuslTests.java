@@ -1,5 +1,6 @@
 package msl.qa.tests;
 
+import io.qameta.allure.AllureId;
 import io.qameta.allure.Feature;
 import io.qameta.allure.Owner;
 import msl.qa.allure.Manual;
@@ -16,6 +17,7 @@ import static io.qameta.allure.Allure.step;
 public class ManuslTests extends TestBase{
 
   @Test
+  @AllureId("47344")
   @Manual
   @DisplayName("Возврат на главную страницу со страницы Услуги->Консалтинг")
   public void testManusl() {
