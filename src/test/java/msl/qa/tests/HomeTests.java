@@ -4,17 +4,21 @@ import io.qameta.allure.Feature;
 import io.qameta.allure.Owner;
 import io.qameta.allure.Severity;
 import io.qameta.allure.SeverityLevel;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Tags;
 import org.junit.jupiter.api.Test;
 
 import static io.qameta.allure.Allure.step;
-import static msl.qa.tests.TestData.*;
+import static msl.qa.tests.TestData.ABOUT_COMPANY;
+import static msl.qa.tests.TestData.NEWS;
+import static msl.qa.tests.TestData.PRODUCTS;
+import static msl.qa.tests.TestData.TITLE;
+import static msl.qa.tests.TestData.TITLE_EDU_CENTERS;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @Feature("Home Page")
-@Tag("ui")
+@Tags({@Tag("ui"), @Tag("smoke"), @Tag("regress")})
 @Owner("SvetaQa")
 @DisplayName("Тесты для HomePage")
 public class HomeTests extends TestBase {

@@ -88,8 +88,8 @@ src/test/java/msl/qa/
 │   ├── EducationPage.java  # page object для сля страницы Образование
 │   ├── HomePage.java       # page object для главной страницы
 │   └── component/
-│       ├── FooterComponent.java # компоненты для page object'ов в UI
-│       └── MainMenu.java        # компоненты для page object'ов в UI
+│       ├── FooterComponent.java # футор
+│       └── MainMenu.java        # главное меню
 └── tests/
     ├── HomeTests.java        # тесты для главной страницы
     ├── SearchTests.java      # тесты для поисковой строки на EducationPage

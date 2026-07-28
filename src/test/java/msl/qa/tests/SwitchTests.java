@@ -4,6 +4,7 @@ import io.qameta.allure.Feature;
 import io.qameta.allure.Owner;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Tags;
 import org.junit.jupiter.api.Test;
 
 import static io.qameta.allure.Allure.step;
@@ -11,7 +12,7 @@ import static msl.qa.tests.TestData.KNOWLEDGE_BASE_TITLE;
 import static org.assertj.core.api.Assertions.assertThat;
 
 @Feature("Switch in new browser tab")
-@Tag("ui")
+@Tags({@Tag("ui"), @Tag("regress")})
 @Owner("SvetaQa")
 @DisplayName("Тесты на открытие страницы в новой вкладке браузера")
 public class SwitchTests extends TestBase {
