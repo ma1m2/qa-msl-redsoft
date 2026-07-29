@@ -15,13 +15,13 @@ import static io.qameta.allure.Allure.step;
 @Owner("SvetaQa")
 @Manual
 @DisplayName("Тесты на возврат на главную страницу через логотип")
-public class ManuslTests extends TestBase{
+public class ManualTests extends TestBase{
 
   @Test
   @AllureId("47344")
   @Manual
   @DisplayName("Возврат на главную страницу со страницы Услуги->Консалтинг")
-  public void testManusl() {
+  public void testManual() {
     step("Открыть главную страницу");
     step("Навести мышку на пункт главного меню 'Услуги' клик на пункт 'Консалтинг'");
     step("Проверить отображение страницы 'Консалтинг'");
