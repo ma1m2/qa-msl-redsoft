@@ -166,13 +166,13 @@ ____
 ### *Allure TestOps Dashboard*
 
 <p align="center">  
-<img title="Allure TestOps Dashboard" src="media/screen/test-ops-dashboard.png" width="850">  
+<img title="Allure TestOps Dashboard" src="media/screen/Dashboard.png" width="850">  
 </p>  
 
 ### *Авто и Ручные тест-кейсы*
 
 <p align="center">  
-<img title="Allure Tests" src="media/screen/test-cases.png" width="850">  
+<img title="Allure Tests" src="media/screen/AutoManual.png" width="850">  
 </p>
 
 ___
