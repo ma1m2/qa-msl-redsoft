@@ -73,6 +73,7 @@ ____
 - ✓ *Переход на страницу Учебные Центры*
 - ✓ *Поиск на странице Учебные Центры*
 - ✓ *Проверка ссылок на социальные сети в футоре*
+- ✓ *Проверка открытие страницы в новой вкладке браузера*
 ____
 <a id="структура-проекта"></a>
 ## 📁 Структура проекта
@@ -108,7 +109,7 @@ ____
 <a id="jenkins"></a>
 ## <img width="25" style="vertical-align:middle" title="Jenkins" src="media/logo/Jenkins.svg"> </a> Сборка в <a target="_blank" href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/"> Jenkins </a>
 Для доступа в Jenkins необходима регистрация на ресурсе [Jenkins](https://jenkins.autotests.cloud/)
-Для запуска сборки необходимо перейти в раздел <code>Build with parameters</code>, выбрать необходимые параметры и нажать кнопку <code>Build</code>.
+Для запуска сборки необходимо перейти в раздел <code>Сборка с параметрами</code>, выбрать необходимые параметры и нажать кнопку <code>Собрать</code>.
 ____
 <p align="center">  
 <a href="https://jenkins.qa.guru/job/C40-ma1m2-redsoft/" target="_blank" rel="noopener noreferrer"><img src="media/screen/Jenkins.png" alt="Jenkins" width="950"/></a>  
