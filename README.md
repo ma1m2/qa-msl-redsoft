@@ -65,7 +65,7 @@ ____
 * Видео выполнения автотеста.
 ____
 <a id="cases"></a>
-## <a name="Примеры автоматизированных тест-кейсов">**Примеры автоматизированных тест-кейсов:**</a>
+## <a name="Примеры автоматизированных тест-кейсов">Примеры автоматизированных тест-кейсов:</a>
 ____
 - ✓ *Проверка открытия главной страницы*
 - ✓ *Отображение лого и главного меню*
@@ -144,13 +144,13 @@ ___
 ### *Основная страница отчёта*
 
 <p align="center">  
-<img title="Allure Overview Dashboard" src="media/screen/Allure Overview.png" width="850">  
+<img title="Allure Overview Dashboard" src="media/screen/AllureOver.png" width="850">  
 </p>  
 
 ### *Тест-кейсы*
 
 <p align="center">  
-<img title="Allure Tests" src="media/screen/Allure Tests.png" width="850">  
+<img title="Allure Tests" src="media/screen/AllureTests.png" width="850">  
 </p>
 
 ### *Графики*
@@ -161,7 +161,7 @@ ___
 
 ___
 <a id="allure-testops"></a>
-## <img alt="Allure" height="25" src="media/logo/AllureTestOps.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://allure.autotests.cloud/project/4065/dashboards">Allure TestOps</a>
+## <img alt="Allure" height="25" src="media/logo/AllureTestOps.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://allure.autotests.cloud/project/5285/dashboards">Allure TestOps</a>
 ____
 ### *Allure TestOps Dashboard*
 
@@ -177,7 +177,7 @@ ____
 
 ___
 <a id="jira"></a>
-## <img alt="Jira" height="25" src="media/logo/Jira.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://jira.autotests.cloud/browse/HOMEWORK-1116">Jira</a>
+## <img alt="Jira" height="25" src="media/logo/Jira.svg" width="25"/></a> Интеграция с <a target="_blank" href="https://jira.qa.guru/projects/REF/issues/REF-4">Jira</a>
 ____
 <p align="center">  
 <img title="Jira" src="media/screen/jira-run-task.png" width="850">  
@@ -192,7 +192,7 @@ ____
 
 ____  
 <p align="center">  
-<img title="Telegram" src="media/screen/tg-bot.png" width="550">  
+<img title="Telegram" src="media/screen/tg.png" width="550">  
 </p>
 
 ____
